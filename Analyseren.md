@@ -6,5 +6,5 @@ Het doel voor deze sprint was om jou gemaakte website (voor Vini Mini) toegankel
 ## WCAG - Audit test 🧪 
 De eerste opdracht die we hebben gedaan was de WCAG Audit test. WCAG staat voor Web Content Accessibility Guidelines. Hierbij heb ik de website van mijn vorige school, het Mediacollege in Amsterdam getest. Ook heb ik een korte test gedaan van mijn pagina van het persoonlijke dagboek van Vini Mini.
 
-Bekijk[hier](https://github.com/Maaike0904/all-human-wcag-audit)de gemaakte WCAG Audit Test
+Bekijk [hier] (https://github.com/Maaike0904/all-human-wcag-audit)de gemaakte WCAG Audit Test
 
