@@ -8,3 +8,8 @@ De eerste opdracht die we hebben gedaan was de WCAG Audit test. WCAG staat voor 
 
 Bekijk [hier](https://github.com/Maaike0904/all-human-wcag-audit) de gemaakte WCAG Audit Test
 
+
+<br><img width="832" alt="Schermafbeelding 2022-11-16 om 12 50 59" src="https://user-images.githubusercontent.com/112861144/202173691-be6e0d7d-d1f9-4b8e-b833-cfdb0e6c49f4.png">
+<br><img width="885" alt="Schermafbeelding 2022-11-16 om 12 51 19" src="https://user-images.githubusercontent.com/112861144/202173701-3d17ef72-ccef-4e29-bee1-e0e58cb876bb.png">
+<br><img width="1420" alt="Schermafbeelding 2022-11-16 om 12 49 21" src="https://user-images.githubusercontent.com/112861144/202173651-63096d6c-f0ff-44d8-9ec1-001834896ec5.png">
+
