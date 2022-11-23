@@ -27,5 +27,5 @@ Verder heb ik de navigatie ook nog aangepast. Ik kwam er achter door door de web
  
 ## Inhoud
 Als feedback had ik gekregen dat het ook leuk zou zijn om de gegevens samen te verwerken met de vragenlijst. De vragen heb ik dus in een soort kaartje verwerkt waarbij je dus steeds naar de volgende kaart kunt klikken. Dit werkt alleen nog niet helaas. Ook heb ik de vragen wat aangepast. Zo hoeft er bijvoorbeeld niet gevraagd te worden naar de achternaam, maar is het wel handig om een email-adres te ontvangen.
-
+<br><img width="589" alt="Schermafbeelding 2022-11-23 om 17 02 30" src="https://user-images.githubusercontent.com/112861144/203592898-45914a43-3e56-4917-846a-ad1dec3c7418.png">
 
