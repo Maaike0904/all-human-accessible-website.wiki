@@ -17,6 +17,10 @@ Ik heb gekeken naar welke kleur er nog goed op leek en ik heb de lightness balk 
 <br>De normale text komt alleen door de WCAG AA test, maar niet door de AAA test. Ik vond dit niet heel erg, want anders wijkt de kleur te veel af van wat er in de huisstijl gebruikt wordt. Hier moest ik dus een goede middenweg in vinden. Verder is de large test er goed door gekomen net als de Graphical objects en de user interfase components. Nu kan ik deze kleur dus goed implementeren.
 <br><img width="719" alt="Schermafbeelding 2022-11-23 om 16 12 09" src="https://user-images.githubusercontent.com/112861144/203583586-f21f5f10-1534-4423-8a56-80cb366fc054.png">
 
+## A11y checklist
+De bovenste contrast checker heeft al verschillende dingen gecheckt van de a11y checklist.
+<br><img width="717" alt="Schermafbeelding 2022-11-23 om 17 08 13" src="https://user-images.githubusercontent.com/112861144/203594612-99a3d683-61df-4299-80f2-f241b891ba29.png">
+
 ## Navigatie
 Verder heb ik de navigatie ook nog aangepast. Ik kwam er achter door door de website heen te tabben dat de tab niet goed door de navigatie ging. Ik heb dus de navigatie dus toegankelijk gemaakt.
 <br>**Before:**
