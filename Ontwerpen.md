@@ -1,8 +1,8 @@
 Ik heb een contrast checker opgezocht aangezien dat mijn enige issue was die niet door de lightroom check kwam. Dit is de contrast checker die ik heb gebruikt: [https://webaim.org/resources/contrastchecker/](https://webaim.org/resources/contrastchecker/)
 
-<br>Ik heb de voorgrond- en achtergrond kleur ingevuld in het schema:
+Ik heb de voorgrond- en achtergrond kleur ingevuld in het schema:
 <br><img width="583" alt="Schermafbeelding 2022-11-23 om 16 10 42" src="https://user-images.githubusercontent.com/112861144/203582770-feefe711-2c71-4b33-8eb2-5a7e49f3552c.png">
-De contrast ratio is 2.6 op 1. Dit is niet genoeg.
+<br>De contrast ratio is 2.6 op 1. Dit is niet genoeg.
 
 
 Hier kwam het volgende resultaat uit:
