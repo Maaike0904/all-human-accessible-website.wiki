@@ -21,8 +21,8 @@ Ik heb gekeken naar welke kleur er nog goed op leek en ik heb de lightness balk 
 De bovenste contrast checker heeft al verschillende dingen gecheckt van de a11y checklist. De dingen die zijn gecheckt heb ik afgevinkt.
 <br><img width="717" alt="Schermafbeelding 2022-11-23 om 17 08 13" src="https://user-images.githubusercontent.com/112861144/203594612-99a3d683-61df-4299-80f2-f241b891ba29.png">
 
-## Navigatie
-Verder heb ik de navigatie ook nog aangepast. Ik kwam er achter door door de website heen te tabben dat de tab niet goed door de navigatie ging. Ik heb dus de navigatie dus toegankelijk gemaakt.
+## Handmatige test
+Verder heb ik de navigatie ook nog aangepast. Ik kwam er door de handmatige test achter dat de tab niet goed door de navigatie ging. Ik heb de navigatie dus beter toegankelijk gemaakt.
 <br>**Before:**
 <br><img width="149" alt="Schermafbeelding 2022-11-14 om 10 45 33" src="https://user-images.githubusercontent.com/112861144/203591213-26e84008-68c5-481e-9e72-a5401a0b5a9a.png">
 
