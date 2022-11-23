@@ -18,7 +18,7 @@ Ik heb gekeken naar welke kleur er nog goed op leek en ik heb de lightness balk 
 <br><img width="719" alt="Schermafbeelding 2022-11-23 om 16 12 09" src="https://user-images.githubusercontent.com/112861144/203583586-f21f5f10-1534-4423-8a56-80cb366fc054.png">
 
 ## A11y checklist
-De bovenste contrast checker heeft al verschillende dingen gecheckt van de a11y checklist.
+De bovenste contrast checker heeft al verschillende dingen gecheckt van de a11y checklist. De dingen die zijn gecheckt heb ik afgevinkt.
 <br><img width="717" alt="Schermafbeelding 2022-11-23 om 17 08 13" src="https://user-images.githubusercontent.com/112861144/203594612-99a3d683-61df-4299-80f2-f241b891ba29.png">
 
 ## Navigatie
