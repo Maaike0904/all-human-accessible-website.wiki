@@ -10,10 +10,13 @@ Bekijk [hier](https://github.com/Maaike0904/all-human-wcag-audit) de gemaakte WC
 
 ## WCAG - Audit test Vini Mini 🥜 
 
-<br><img width="1420" alt="Schermafbeelding 2022-11-16 om 12 49 21" src="https://user-images.githubusercontent.com/112861144/202173651-63096d6c-f0ff-44d8-9ec1-001834896ec5.png">
+<br><img width="1380" alt="Schermafbeelding 2022-11-23 om 15 53 43" src="https://user-images.githubusercontent.com/112861144/203577510-44d189e0-2cbd-4c32-a63a-05dd78d04107.png">
+
 <br>De website heeft een accessibility van 96, dit is best goed, maar er kan zeker nog wat verbeterd worden.
-<br><img width="885" alt="Schermafbeelding 2022-11-16 om 12 51 19" src="https://user-images.githubusercontent.com/112861144/202173701-3d17ef72-ccef-4e29-bee1-e0e58cb876bb.png">
-<br><img width="832" alt="Schermafbeelding 2022-11-16 om 12 50 59" src="https://user-images.githubusercontent.com/112861144/202173691-be6e0d7d-d1f9-4b8e-b833-cfdb0e6c49f4.png">
-<br> Je ziet dus dat er problemen zijn op het gebied van contrast. Deze problemen gaat over het witte blok met border shadow om de invoervelden heen, de rood/roze tekst en de buttonkleur op de witte achtergrond. Deze issues ga ik dus zeker oplossen
+<br><img width="455" alt="Schermafbeelding 2022-11-23 om 15 40 36" src="https://user-images.githubusercontent.com/112861144/203577673-3c08c66e-a15d-40da-8def-2f01d44fb569.png">
+<br><img width="460" alt="Schermafbeelding 2022-11-23 om 15 40 45" src="https://user-images.githubusercontent.com/112861144/203577694-654a3cb5-e36e-4660-ad00-d80d86000ccf.png">
+<br><img width="455" alt="Schermafbeelding 2022-11-23 om 15 40 41" src="https://user-images.githubusercontent.com/112861144/203577753-a48282d7-a435-478e-aac4-f709b47ff63e.png">
+
+<br> Je ziet dus dat er problemen zijn op het gebied van contrast. Deze problemen gaan over het witte blok met border shadow, de button kleur op de witte achtergrond en de titel (H1). Deze issues ga ik oplossen.
 
 
