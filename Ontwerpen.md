@@ -1,4 +1,4 @@
-## Contrast:
+## Contrast
 <br>Ik heb een contrast checker opgezocht aangezien dat mijn enige issue was die niet door de lightroom check kwam. Dit is de contrast checker die ik heb gebruikt: [https://webaim.org/resources/contrastchecker/](https://webaim.org/resources/contrastchecker/)
 
 Ik heb de voorgrond- en achtergrond kleur ingevuld in het schema:
